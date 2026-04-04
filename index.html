@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pink Threads</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container nav">
+      <a href="#home" class="brand">
+        <span class="brand-badge">🧶</span>
+        <span>Pink Threads</span>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#shop">Products</a>
+        <a href="#about">About</a>
+        <a href="#custom">Custom Orders</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="btn btn-soft" href="#contact">Instagram</a>
+        <button class="btn btn-primary cart-button" id="openCartBtn">
+          Cart <span class="cart-count" id="navCartCount">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">Handmade bouquets, plushies, keychains & gifts</span>
+          <h1>Soft crochet pieces made to feel special.</h1>
+          <p>
+            Pink Threads is a cozy handmade crochet store for bouquets, keychains, and custom gifts.
+            Browse the collection, add products to your cart, and place your order through a simple
+            checkout flow.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#shop">Browse Collection</a>
+            <a class="btn btn-outline" href="#custom">Request Custom Order</a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat">
+              <strong>100%</strong>
+              <span>Handmade</span>
+            </div>
+            <div class="stat">
+              <strong>Gift</strong>
+              <span>Ready wrapping</span>
+            </div>
+            <div class="stat">
+              <strong>6</strong>
+              <span>Featured products</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-showcase">
+          <div class="hero-product">
+            <span class="hero-badge">Featured Product</span>
+            <img src="edited-orchid-bouquet.png" alt="Featured Pink Threads orchid bouquet" />
+            <div class="hero-price">
+              <small>Starting from</small>
+              <strong>₹349-1400</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="shop">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="tag">Shop Collection</div>
+            <h2>Pick your favorite crochet piece</h2>
+          </div>
+          <p>
+            A cleaner ecommerce layout focused on product browsing, cart interaction, and checkout.
+          </p>
+        </div>
+
+        <div class="filter-bar" id="filterBar">
+          <button class="filter-chip active" data-filter="all">All</button>
+          <button class="filter-chip" data-filter="bouquet">Bouquets</button>
+          <button class="filter-chip" data-filter="mini">Mini Bouquets</button>
+          <button class="filter-chip" data-filter="keychain">Keychains</button>
+        </div>
+
+        <div class="products-grid" id="productsGrid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container story-grid">
+        <div class="story-card">
+          <div class="tag">About Pink Threads</div>
+          <h2>Handmade, soft, and gift-ready.</h2>
+          <p>
+            Pink Threads focuses on crochet bouquets and accessories that feel premium, personal,
+            and beautifully presented.
+          </p>
+          <p>
+            This version of the website is redesigned to feel more like a real storefront: cleaner
+            hero section, stronger product cards, and a direct cart and checkout flow.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="mini-pill">Custom Orders</div>
+            <p>Choose bouquet colors, wrapping styles, or request personalized crochet pieces.</p>
+          </div>
+          <div class="feature-card">
+            <div class="mini-pill">Gift Packaging</div>
+            <p>Every bouquet can be prepared as a ready-to-gift handmade order.</p>
+          </div>
+          <div class="feature-card">
+            <div class="mini-pill">Real Cart Flow</div>
+            <p>Add to cart, update quantity, view totals, and complete a checkout form.</p>
+          </div>
+          <div class="feature-card">
+            <div class="mini-pill">Modern Layout</div>
+            <p>Soft visuals, premium spacing, and a cleaner structure built for selling.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="custom">
+      <div class="container newsletter">
+        <div class="tag">Custom Orders</div>
+        <h2>Want your own bouquet or keychain style?</h2>
+        <p>
+          From flower combinations to wrapping paper and mini add-ons, Pink Threads can create
+          personalized crochet gifts for birthdays, anniversaries, or special moments.
+        </p>
+
+        <form class="newsletter-form" onsubmit="event.preventDefault()">
+          <input type="text" placeholder="Enter your email or Instagram handle" />
+          <button class="btn btn-primary" type="submit">Request a Custom Order</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="container footer-box">
+      <div>
+        <h3>Pink Threads</h3>
+        <p>Handmade crochet bouquets, keychains, and aesthetic gift pieces.</p>
+      </div>
+      <div>
+        <p>Instagram: @_pinkthreads_</p>
+        <p>WhatsApp orders available</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="drawer" id="cartDrawer">
+    <div class="overlay" data-close-cart></div>
+    <aside class="cart-panel">
+      <div class="cart-header">
+        <div>
+          <div class="tag">Your Cart</div>
+          <h2>Shopping bag</h2>
+        </div>
+        <button class="icon-btn" data-close-cart>&times;</button>
+      </div>
+
+      <div class="cart-items" id="cartItems"></div>
+
+      <div class="cart-summary" id="cartSummary">
+        <div class="summary-line">
+          <span>Subtotal</span>
+          <strong id="subtotalValue">₹0</strong>
+        </div>
+        <div class="summary-line">
+          <span>Delivery</span>
+          <strong id="deliveryValue">₹0</strong>
+        </div>
+        <div class="summary-line total">
+          <span>Total</span>
+          <strong id="totalValue">₹0</strong>
+        </div>
+        <p>Delivery is a simple flat rate for demo purposes.</p>
+        <button class="btn btn-primary full-width" id="checkoutBtn">Proceed to Checkout</button>
+      </div>
+    </aside>
+  </div>
+
+  <div class="modal" id="checkoutModal">
+    <div class="overlay" data-close-checkout></div>
+    <div class="checkout-panel">
+      <div class="checkout-header">
+        <div>
+          <div class="tag">Checkout</div>
+          <h2>Complete your order</h2>
+        </div>
+        <button class="icon-btn" data-close-checkout>&times;</button>
+      </div>
+
+      <div class="checkout-grid">
+        <form class="checkout-form" id="checkoutForm">
+          <div class="row">
+            <input type="text" id="fullName" placeholder="Full name" required />
+            <input type="tel" id="phone" placeholder="Phone number" required />
+          </div>
+
+          <input type="email" id="email" placeholder="Email address" required />
+          <textarea id="address" rows="4" placeholder="Delivery address" required></textarea>
+
+          <div class="row">
+            <input type="text" id="city" placeholder="City" required />
+            <input type="text" id="pincode" placeholder="Pincode" required />
+          </div>
+
+          <div class="row">
+            <select id="paymentMethod" required>
+              <option value="">Select payment method</option>
+              <option value="Cash on Delivery">Cash on Delivery</option>
+              <option value="UPI">UPI</option>
+              <option value="Card">Card</option>
+            </select>
+            <input type="text" id="coupon" placeholder="Coupon code (optional)" />
+          </div>
+
+          <button class="btn btn-primary" type="submit">Place Order</button>
+        </form>
+
+        <div class="checkout-review">
+          <h4>Order Summary</h4>
+          <div id="checkoutReviewItems"></div>
+
+          <div class="summary-line summary-top">
+            <span>Subtotal</span>
+            <strong id="checkoutSubtotal">₹0</strong>
+          </div>
+          <div class="summary-line">
+            <span>Delivery</span>
+            <strong id="checkoutDelivery">₹0</strong>
+          </div>
+          <div class="summary-line total">
+            <span>Total</span>
+            <strong id="checkoutTotal">₹0</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal" id="successModal">
+    <div class="overlay" data-close-success></div>
+    <div class="success-box">
+      <div class="success-icon">✓</div>
+      <div class="tag">Order placed</div>
+      <h2>Thank you for shopping at Pink Threads</h2>
+      <p id="successMessage">Your crochet order has been placed successfully.</p>
+      <button class="btn btn-primary" data-close-success>Continue Shopping</button>
+    </div>
+  </div>
+
+  <script>
+    const products = [
+      {
+        id: 1,
+        name: "Orchid Bouquet",
+        category: "bouquet",
+        price: 1400,
+        image: "edited-orchid-bouquet.png",
+        tag: "Bouquet",
+        desc: "Elegant lavender orchids with soft gift wrap styling."
+      },
+      {
+        id: 2,
+        name: "Mixed Tulip Bouquet",
+        category: "bouquet",
+        price: 849,
+        image: "edited-mixed-tulip-bouquet.png",
+        tag: "Bouquet",
+        desc: "A colorful arrangement with tulips, daisies, and valley flowers."
+      },
+      {
+        id: 3,
+        name: "Bunny Charm",
+        category: "keychain",
+        price: 349,
+        image: "edited-keychain-bunny.png",
+        tag: "Keychain",
+        desc: "Adorable crochet bunny keychain with cute accessory details."
+      },
+      {
+        id: 4,
+        name: "Rose & Daisy Wrap",
+        category: "bouquet",
+        price: 1300,
+        image: "edited-rose-daisy-bouquet.png",
+        tag: "Bouquet",
+        desc: "Bold red roses paired with bright daisies in a dramatic bouquet style."
+      },
+      {
+        id: 5,
+        name: "Pastel Mini Bouquet",
+        category: "mini",
+        price: 499,
+        image: "edited-pastel-mini-bouquet.png",
+        tag: "Mini Bouquet",
+        desc: "Soft pink and white florals in a sweet compact arrangement."
+      },
+      {
+        id: 6,
+        name: "Modern Bloom Bundle",
+        category: "bouquet",
+        price: 749,
+        image: "edited-modern-bouquet.png",
+        tag: "Bouquet",
+        desc: "Clean, aesthetic bouquet styling for gifting and decor."
+      }
+    ];
+
+    let activeFilter = "all";
+    let cart = [];
+
+    const productsGrid = document.getElementById("productsGrid");
+    const filterBar = document.getElementById("filterBar");
+    const navCartCount = document.getElementById("navCartCount");
+    const cartDrawer = document.getElementById("cartDrawer");
+    const checkoutModal = document.getElementById("checkoutModal");
+    const successModal = document.getElementById("successModal");
+    const cartItems = document.getElementById("cartItems");
+    const subtotalValue = document.getElementById("subtotalValue");
+    const deliveryValue = document.getElementById("deliveryValue");
+    const totalValue = document.getElementById("totalValue");
+    const checkoutReviewItems = document.getElementById("checkoutReviewItems");
+    const checkoutSubtotal = document.getElementById("checkoutSubtotal");
+    const checkoutDelivery = document.getElementById("checkoutDelivery");
+    const checkoutTotal = document.getElementById("checkoutTotal");
+    const checkoutForm = document.getElementById("checkoutForm");
+    const successMessage = document.getElementById("successMessage");
+
+    function formatPrice(value) {
+      return `₹${value}`;
+    }
+
+    function getFilteredProducts() {
+      if (activeFilter === "all") return products;
+      return products.filter(product => product.category === activeFilter);
+    }
+
+    function renderProducts() {
+      const filtered = getFilteredProducts();
+
+      productsGrid.innerHTML = filtered.map(product => `
+        <article class="product-card">
+          <div class="product-media">
+            <span class="pill">${product.tag}</span>
+            <img src="${product.image}" alt="${product.name}" />
+          </div>
+          <div class="product-content">
+            <div class="product-top">
+              <div>
+                <h3>${product.name}</h3>
+                <p>${product.desc}</p>
+              </div>
+              <span class="price">${formatPrice(product.price)}</span>
+            </div>
+            <div class="product-actions">
+              <button class="btn btn-primary" onclick="addToCart(${product.id})">Add to Cart</button>
+              <button class="btn btn-soft" onclick="buyNow(${product.id})">Buy Now</button>
+            </div>
+          </div>
+        </article>
+      `).join("");
+    }
+
+    function addToCart(productId) {
+      const existing = cart.find(item => item.id === productId);
+
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        const product = products.find(p => p.id === productId);
+        cart.push({ ...product, qty: 1 });
+      }
+
+      renderCart();
+    }
+
+    function buyNow(productId) {
+      addToCart(productId);
+      openCart();
+    }
+
+    function updateQty(productId, change) {
+      const item = cart.find(entry => entry.id === productId);
+      if (!item) return;
+
+      item.qty += change;
+
+      if (item.qty <= 0) {
+        cart = cart.filter(entry => entry.id !== productId);
+      }
+
+      renderCart();
+    }
+
+    function removeItem(productId) {
+      cart = cart.filter(item => item.id !== productId);
+      renderCart();
+    }
+
+    function getCartTotals() {
+      const subtotal = cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
+      const delivery = cart.length ? 79 : 0;
+
+      return {
+        subtotal,
+        delivery,
+        total: subtotal + delivery
+      };
+    }
+
+    function renderCart() {
+      const totalItems = cart.reduce((sum, item) => sum + item.qty, 0);
+      navCartCount.textContent = totalItems;
+
+      if (!cart.length) {
+        cartItems.innerHTML = `
+          <div class="empty-cart">
+            <h3>Your cart is empty</h3>
+            <p>Add a few crochet pieces to continue shopping.</p>
+          </div>
+        `;
+      } else {
+        cartItems.innerHTML = cart.map(item => `
+          <div class="cart-item">
+            <img src="${item.image}" alt="${item.name}" />
+            <div>
+              <h4>${item.name}</h4>
+              <div class="summary-line">
+                <span>${formatPrice(item.price)}</span>
+                <strong>${formatPrice(item.price * item.qty)}</strong>
+              </div>
+              <div class="cart-item-meta">
+                <div class="qty-controls">
+                  <button onclick="updateQty(${item.id}, -1)">−</button>
+                  <span>${item.qty}</span>
+                  <button onclick="updateQty(${item.id}, 1)">+</button>
+                </div>
+                <button class="remove-link" onclick="removeItem(${item.id})">Remove</button>
+              </div>
+            </div>
+          </div>
+        `).join("");
+      }
+
+      const totals = getCartTotals();
+      subtotalValue.textContent = formatPrice(totals.subtotal);
+      deliveryValue.textContent = formatPrice(totals.delivery);
+      totalValue.textContent = formatPrice(totals.total);
+
+      renderCheckoutReview();
+    }
+
+    function renderCheckoutReview() {
+      const totals = getCartTotals();
+
+      checkoutReviewItems.innerHTML = cart.map(item => `
+        <div class="review-item">
+          <span>${item.name} × ${item.qty}</span>
+          <strong>${formatPrice(item.price * item.qty)}</strong>
+        </div>
+      `).join("") || "<p>No items in cart yet.</p>";
+
+      checkoutSubtotal.textContent = formatPrice(totals.subtotal);
+      checkoutDelivery.textContent = formatPrice(totals.delivery);
+      checkoutTotal.textContent = formatPrice(totals.total);
+    }
+
+    function openCart() {
+      cartDrawer.classList.add("active");
+      document.body.classList.add("no-scroll");
+    }
+
+    function closeCart() {
+      cartDrawer.classList.remove("active");
+      if (!checkoutModal.classList.contains("active") && !successModal.classList.contains("active")) {
+        document.body.classList.remove("no-scroll");
+      }
+    }
+
+    function openCheckout() {
+      if (!cart.length) {
+        alert("Your cart is empty. Add a product first.");
+        return;
+      }
+
+      checkoutModal.classList.add("active");
+      document.body.classList.add("no-scroll");
+      renderCheckoutReview();
+    }
+
+    function closeCheckout() {
+      checkoutModal.classList.remove("active");
+      if (!cartDrawer.classList.contains("active") && !successModal.classList.contains("active")) {
+        document.body.classList.remove("no-scroll");
+      }
+    }
+
+    function openSuccess(message) {
+      successMessage.textContent = message;
+      successModal.classList.add("active");
+      document.body.classList.add("no-scroll");
+    }
+
+    function closeSuccess() {
+      successModal.classList.remove("active");
+      if (!cartDrawer.classList.contains("active") && !checkoutModal.classList.contains("active")) {
+        document.body.classList.remove("no-scroll");
+      }
+    }
+
+    filterBar.addEventListener("click", (event) => {
+      const button = event.target.closest(".filter-chip");
+      if (!button) return;
+
+      activeFilter = button.dataset.filter;
+
+      document.querySelectorAll(".filter-chip").forEach(chip => chip.classList.remove("active"));
+      button.classList.add("active");
+
+      renderProducts();
+    });
+
+    document.getElementById("openCartBtn").addEventListener("click", openCart);
+    document.querySelectorAll("[data-close-cart]").forEach(el => el.addEventListener("click", closeCart));
+    document.querySelectorAll("[data-close-checkout]").forEach(el => el.addEventListener("click", closeCheckout));
+    document.querySelectorAll("[data-close-success]").forEach(el => el.addEventListener("click", closeSuccess));
+    document.getElementById("checkoutBtn").addEventListener("click", openCheckout);
+
+    checkoutForm.addEventListener("submit", (event) => {
+      event.preventDefault();
+
+      if (!cart.length) return;
+
+      const name = document.getElementById("fullName").value.trim();
+      const paymentMethod = document.getElementById("paymentMethod").value;
+      const totals = getCartTotals();
+
+      cart = [];
+      renderCart();
+      checkoutForm.reset();
+      closeCheckout();
+      closeCart();
+
+      openSuccess(
+        `Thank you, ${name || "customer"}! Your order for ${formatPrice(totals.total)} has been placed successfully via ${paymentMethod || "your selected payment method"}.`
+      );
+    });
+
+    renderProducts();
+    renderCart();
+
+    window.addToCart = addToCart;
+    window.buyNow = buyNow;
+    window.updateQty = updateQty;
+    window.removeItem = removeItem;
+  </script>
+</body>
+</html>
